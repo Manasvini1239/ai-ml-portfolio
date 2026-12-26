@@ -13,79 +13,45 @@
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Certificate link fixes -->
   <style>
-    .cert-list .cert-link {
+    /* Make certificate cards fully clickable */
+    a.cert-link {
       display: flex;
       align-items: center;
-      gap: 16px;
-      width: 100%;
-      position: relative;
-      z-index: 10;
-      cursor: pointer;
       text-decoration: none;
       color: inherit;
+      cursor: pointer;
+      position: relative;
+      z-index: 2;
       pointer-events: auto;
-      transition: transform .2s ease, border-color .2s ease;
     }
 
-    .cert-list .cert-link:hover {
+    a.cert-link:hover {
       transform: translateY(-3px);
-      border-color: #b88cff;
     }
 
-    .cert-list .cert-link .cert-info {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .cert-list .cert-link .cert-arrow {
+    a.cert-link .cert-arrow {
       margin-left: auto;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 14px;
-      border: 1px solid rgba(190,164,255,.35);
-      border-radius: 8px;
-      color: #d18bff;
-      font-size: 13px;
-      font-weight: 700;
-      white-space: nowrap;
       pointer-events: none;
     }
 
-    .cert-list .cert-pending {
+    .cert-pending {
       display: flex;
       align-items: center;
-      gap: 16px;
-      width: 100%;
-      position: relative;
-      z-index: 2;
     }
 
-    .cert-pending .cert-info {
-      flex: 1;
-    }
-
-    @media(max-width: 600px) {
-      .cert-list .cert-link {
-        gap: 10px;
-      }
-
-      .cert-list .cert-link .cert-arrow {
-        padding: 8px;
-        font-size: 11px;
-      }
+    .cert-pending .cert-status {
+      margin-left: auto;
+      font-size: 12px;
+      opacity: 0.7;
     }
   </style>
 </head>
 
 <body>
-
   <div class="background-glow glow-one"></div>
   <div class="background-glow glow-two"></div>
 
-  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="navbar container">
       <a class="logo" href="#home">MU<span>.</span></a>
@@ -107,8 +73,8 @@
 
     <!-- HERO -->
     <section class="hero container" id="home">
-
       <div class="hero-copy">
+
         <div class="availability">
           <span class="status-dot"></span>
           OPEN TO AI/ML INTERNSHIP OPPORTUNITIES
@@ -122,8 +88,8 @@
 
         <p class="hero-description">
           I enjoy turning ideas into practical applications using AI,
-          machine learning and software development. I'm currently building
-          projects and growing my skills through hands-on learning.
+          machine learning and software development. I'm currently
+          building projects and growing my skills through hands-on learning.
         </p>
 
         <div class="hero-actions">
@@ -152,7 +118,7 @@
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="Decorative AI-inspired graphic">
+      <div class="hero-visual" aria-label="AI-inspired graphic">
         <div class="orbit orbit-a"></div>
         <div class="orbit orbit-b"></div>
         <div class="orbit orbit-c"></div>
@@ -173,19 +139,16 @@
       <a class="scroll-cue" href="#about">
         SCROLL TO EXPLORE <span>↓</span>
       </a>
-
     </section>
 
     <!-- ABOUT -->
     <section class="section container" id="about">
-
       <div class="section-heading">
         <p class="eyebrow">01 / ABOUT</p>
         <h2>A little about <span class="gradient-text">me.</span></h2>
       </div>
 
       <div class="about-grid">
-
         <div class="about-text glass-card">
           <p>
             I'm an undergraduate student pursuing a B.E. in Artificial
@@ -210,12 +173,8 @@
 
         <div class="education-card glass-card">
           <span class="card-kicker">EDUCATION</span>
-
           <h3>B.E. — Artificial Intelligence & Machine Learning</h3>
-
-          <p class="muted">
-            BMS Institute of Technology and Management
-          </p>
+          <p class="muted">BMS Institute of Technology and Management</p>
 
           <div class="education-meta">
             <span>2023 — 2027</span>
@@ -223,16 +182,13 @@
           </div>
 
           <div class="mini-line"></div>
-
           <p class="muted small">Bengaluru, India</p>
         </div>
-
       </div>
     </section>
 
     <!-- SKILLS -->
     <section class="section container" id="skills">
-
       <div class="section-heading">
         <p class="eyebrow">02 / TOOLKIT</p>
         <h2>Skills I'm <span class="gradient-text">developing.</span></h2>
@@ -242,7 +198,6 @@
       </div>
 
       <div class="skills-grid">
-
         <article class="skill-card glass-card">
           <div class="skill-icon">⌘</div>
           <h3>Programming</h3>
@@ -287,19 +242,16 @@
             <span>VS Code</span>
           </div>
         </article>
-
       </div>
 
       <p class="skill-note">
         Skill levels are intentionally not rated; this portfolio focuses
         on the technologies I've explored and used.
       </p>
-
     </section>
 
     <!-- PROJECTS -->
     <section class="section container" id="projects">
-
       <div class="section-heading">
         <p class="eyebrow">03 / SELECTED WORK</p>
         <h2>Projects I've <span class="gradient-text">built.</span></h2>
@@ -321,18 +273,15 @@
           </div>
 
           <h3>HireSense AI</h3>
-
           <p>
             A recruitment platform prototype that parses resumes,
-            stores candidate and job information, and matches
-            candidates against job requirements.
+            stores candidate and job information, and matches candidates
+            against job requirements.
           </p>
 
           <div class="tags">
-            <span>Python</span>
-            <span>FastAPI</span>
-            <span>SQLAlchemy</span>
-            <span>SQLite</span>
+            <span>Python</span><span>FastAPI</span>
+            <span>SQLAlchemy</span><span>SQLite</span>
             <span>PDF Parsing</span>
           </div>
 
@@ -354,7 +303,6 @@
           </div>
 
           <h3>ScamSaarthi AI</h3>
-
           <p>
             A hybrid scam-analysis application combining AI-assisted
             analysis and rule-based fallback checks, with voice analysis
@@ -362,10 +310,8 @@
           </p>
 
           <div class="tags">
-            <span>Python</span>
-            <span>Streamlit</span>
-            <span>AI APIs</span>
-            <span>SQLite</span>
+            <span>Python</span><span>Streamlit</span>
+            <span>AI APIs</span><span>SQLite</span>
             <span>Speech-to-Text</span>
           </div>
 
@@ -387,18 +333,15 @@
           </div>
 
           <h3>Mimi — College Information Assistant</h3>
-
           <p>
             A conversational web application designed to answer
-            college-related questions using a knowledge base
-            and language-model integration.
+            college-related questions using a knowledge base and
+            language-model integration.
           </p>
 
           <div class="tags">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>Gemini API</span>
-            <span>SQLite</span>
+            <span>Python</span><span>Flask</span>
+            <span>Gemini API</span><span>SQLite</span>
             <span>NLP</span>
           </div>
 
@@ -415,123 +358,109 @@
         Project descriptions reflect current prototypes and implementations.
         Features may evolve as development continues.
       </p>
-
     </section>
 
     <!-- CERTIFICATIONS -->
     <section class="section container" id="certifications">
-
       <div class="section-heading">
         <p class="eyebrow">04 / LEARNING</p>
         <h2>Certifications & <span class="gradient-text">learning.</span></h2>
-        <p class="section-intro">
-          Professional certifications and technical learning achievements.
-        </p>
       </div>
 
       <div class="cert-list">
 
-        <!-- SNOWFLAKE -->
+        <!-- Snowflake -->
         <a class="cert-row glass-card cert-link"
            href="https://achieve.snowflake.com/06c74471-f914-4bee-aa04-421189009191#acc.5WvgJkCr"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View SnowPro Associate certificate">
 
           <div class="cert-mark">☁</div>
-
-          <div class="cert-info">
+          <div>
             <h3>SnowPro Associate</h3>
             <p class="muted">Snowflake · 2026</p>
           </div>
-
-          <span class="cert-arrow">View Certificate ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
-        <!-- GOOGLE CLOUD TERRAFORM -->
+        <!-- Google Cloud Terraform -->
         <a class="cert-row glass-card cert-link"
            href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23914066"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Google Cloud Terraform certificate">
 
           <div class="cert-mark">G</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Build Infrastructure with Terraform on Google Cloud</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-
-          <span class="cert-arrow">View Certificate ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
-        <!-- ELASTIC GOOGLE CLOUD -->
+        <!-- Elastic Google Cloud Infrastructure -->
         <a class="cert-row glass-card cert-link"
            href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23913777"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Elastic Google Cloud Infrastructure certificate">
 
           <div class="cert-mark">G</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Elastic Google Cloud Infrastructure: Scaling and Automation</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-
-          <span class="cert-arrow">View Certificate ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
-        <!-- GOOGLE CLOUD FUNDAMENTALS -->
+        <!-- Google Cloud Fundamentals -->
         <a class="cert-row glass-card cert-link"
            href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23807959"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Google Cloud Fundamentals certificate">
 
           <div class="cert-mark">G</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Google Cloud Fundamentals: Core Infrastructure</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-
-          <span class="cert-arrow">View Certificate ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
-        <!-- PYTHON FUNDAMENTALS -->
+        <!-- Infosys Python Fundamentals -->
         <div class="cert-row glass-card cert-pending">
-
           <div class="cert-mark">I</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Python Fundamentals</h3>
             <p class="muted">Infosys Springboard</p>
           </div>
-
-          <span class="muted">Verification link pending</span>
+          <span class="cert-status">Certificate</span>
         </div>
 
-        <!-- GIT CERTIFICATE -->
+        <!-- Git -->
         <a class="cert-row glass-card cert-link"
            href="./1-0a0f1dc9-af4a-44b0-a167-2c5e59b27df5.pdf"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Hands-on Version Control with Git certificate">
 
           <div class="cert-mark">G</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Hands-on Version Control with Git</h3>
             <p class="muted">Certification</p>
           </div>
-
-          <span class="cert-arrow">View Certificate ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
-        <!-- ORACLE -->
+        <!-- Oracle -->
         <a class="cert-row glass-card cert-link"
            href="https://mylearn.oracle.com/ou/learning-path/ai-for-you-training-and-assessment/152600"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Oracle AI for You learning path">
 
           <div class="cert-mark">O</div>
-
-          <div class="cert-info">
+          <div>
             <h3>Oracle AI for You</h3>
             <p class="muted">Oracle</p>
           </div>
-
-          <span class="cert-arrow">View Learning Path ↗</span>
+          <span class="cert-arrow">↗</span>
         </a>
 
       </div>
@@ -539,14 +468,11 @@
       <p class="skill-note">
         Explore my certifications and learning achievements.
       </p>
-
     </section>
 
     <!-- CONTACT -->
     <section class="contact-section" id="contact">
-
       <div class="container contact-inner">
-
         <p class="eyebrow">05 / CONTACT</p>
 
         <h2>
@@ -571,28 +497,23 @@
           <a href="https://github.com/Manasvini1239"
              target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
-
       </div>
-
     </section>
 
   </main>
 
   <!-- FOOTER -->
   <footer class="footer container">
-
     <a class="logo" href="#home">MU<span>.</span></a>
 
     <p>
-      Designed & built with curiosity.
-      © <span id="year"></span> Manasvini Udupa
+      Designed & built with curiosity. ©
+      <span id="year"></span> Manasvini Udupa
     </p>
 
     <a href="#home">Back to top ↑</a>
-
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
