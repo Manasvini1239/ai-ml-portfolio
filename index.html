@@ -6,19 +6,93 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="AI and Machine Learning engineering portfolio." />
   <title>Manasvini Udupa | AI & ML Engineer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Certificate link fixes -->
+  <style>
+    .cert-list .cert-link {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      position: relative;
+      z-index: 10;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      pointer-events: auto;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .cert-list .cert-link:hover {
+      transform: translateY(-3px);
+      border-color: #b88cff;
+    }
+
+    .cert-list .cert-link .cert-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cert-list .cert-link .cert-arrow {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border: 1px solid rgba(190,164,255,.35);
+      border-radius: 8px;
+      color: #d18bff;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .cert-list .cert-pending {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cert-pending .cert-info {
+      flex: 1;
+    }
+
+    @media(max-width: 600px) {
+      .cert-list .cert-link {
+        gap: 10px;
+      }
+
+      .cert-list .cert-link .cert-arrow {
+        padding: 8px;
+        font-size: 11px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
   <div class="background-glow glow-one"></div>
   <div class="background-glow glow-two"></div>
 
+  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="navbar container">
       <a class="logo" href="#home">MU<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">☰</button>
+
       <div class="nav-links" id="navLinks">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -30,33 +104,50 @@
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero container" id="home">
+
       <div class="hero-copy">
-        <div class="availability"><span class="status-dot"></span> OPEN TO AI/ML INTERNSHIP OPPORTUNITIES</div>
+        <div class="availability">
+          <span class="status-dot"></span>
+          OPEN TO AI/ML INTERNSHIP OPPORTUNITIES
+        </div>
+
         <p class="eyebrow">HELLO, I'M</p>
+
         <h1>Manasvini<br><span class="gradient-text">Udupa.</span></h1>
+
         <h2>AI & Machine Learning Engineering Student</h2>
+
         <p class="hero-description">
-          I enjoy turning ideas into practical applications using AI, machine learning
-          and software development. I'm currently building projects and growing my
-          skills through hands-on learning.
+          I enjoy turning ideas into practical applications using AI,
+          machine learning and software development. I'm currently building
+          projects and growing my skills through hands-on learning.
         </p>
 
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">
             Explore my work <span>↗</span>
           </a>
-          <a class="button button-secondary" href="./Manasvini_Udupa_Resume.pdf" download>
+
+          <a class="button button-secondary"
+             href="./Manasvini_Udupa_Resume.pdf" download>
             Download Resume ↓
           </a>
+
           <a class="button button-secondary" href="#contact">
             Get in touch
           </a>
         </div>
 
         <div class="social-links">
-          <a href="https://github.com/Manasvini1239" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/manasvini-udupa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/Manasvini1239"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+          <a href="https://www.linkedin.com/in/manasvini-udupa/"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
           <a href="mailto:manasvini.udupa@gmail.com">Email ↗</a>
         </div>
       </div>
@@ -65,218 +156,443 @@
         <div class="orbit orbit-a"></div>
         <div class="orbit orbit-b"></div>
         <div class="orbit orbit-c"></div>
+
         <div class="core-card">
           <div class="core-icon">✳</div>
           <span class="core-label">BUILDING WITH</span>
           <strong>AI<span>.</span></strong>
           <small>Ideas → Intelligent solutions</small>
         </div>
+
         <div class="floating-chip chip-top">⌘ Machine Learning</div>
         <div class="floating-chip chip-bottom">✦ Generative AI</div>
         <div class="spark spark-one">✦</div>
         <div class="spark spark-two">✧</div>
       </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+
+      <a class="scroll-cue" href="#about">
+        SCROLL TO EXPLORE <span>↓</span>
+      </a>
+
     </section>
 
+    <!-- ABOUT -->
     <section class="section container" id="about">
+
       <div class="section-heading">
         <p class="eyebrow">01 / ABOUT</p>
         <h2>A little about <span class="gradient-text">me.</span></h2>
       </div>
+
       <div class="about-grid">
+
         <div class="about-text glass-card">
           <p>
-            I'm an undergraduate student pursuing a B.E. in Artificial Intelligence
-            and Machine Learning at BMS Institute of Technology and Management.
+            I'm an undergraduate student pursuing a B.E. in Artificial
+            Intelligence and Machine Learning at BMS Institute of
+            Technology and Management.
           </p>
+
           <p>
-            I like exploring how intelligent systems work and creating useful
-            applications around real-world problems. My recent work includes an
-            AI-powered recruitment platform, a scam-detection assistant and a
-            conversational college information chatbot.
+            I like exploring how intelligent systems work and creating
+            useful applications around real-world problems. My recent
+            work includes an AI-powered recruitment platform, a
+            scam-detection assistant and a conversational college
+            information chatbot.
           </p>
+
           <p>
-            I'm looking for opportunities where I can learn from experienced
-            developers, contribute to meaningful projects and strengthen my
-            engineering fundamentals.
+            I'm looking for opportunities where I can learn from
+            experienced developers, contribute to meaningful projects
+            and strengthen my engineering fundamentals.
           </p>
         </div>
+
         <div class="education-card glass-card">
           <span class="card-kicker">EDUCATION</span>
+
           <h3>B.E. — Artificial Intelligence & Machine Learning</h3>
-          <p class="muted">BMS Institute of Technology and Management</p>
-          <div class="education-meta"><span>2023 — 2027</span><span>CGPA: 8.04 / 10</span></div>
+
+          <p class="muted">
+            BMS Institute of Technology and Management
+          </p>
+
+          <div class="education-meta">
+            <span>2023 — 2027</span>
+            <span>CGPA: 8.04 / 10</span>
+          </div>
+
           <div class="mini-line"></div>
+
           <p class="muted small">Bengaluru, India</p>
         </div>
+
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section class="section container" id="skills">
+
       <div class="section-heading">
         <p class="eyebrow">02 / TOOLKIT</p>
         <h2>Skills I'm <span class="gradient-text">developing.</span></h2>
-        <p class="section-intro">A growing toolkit built through coursework, practice and projects.</p>
+        <p class="section-intro">
+          A growing toolkit built through coursework, practice and projects.
+        </p>
       </div>
+
       <div class="skills-grid">
+
         <article class="skill-card glass-card">
           <div class="skill-icon">⌘</div>
           <h3>Programming</h3>
-          <div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span></div>
+          <div class="tags">
+            <span>Python</span>
+            <span>Java</span>
+            <span>JavaScript</span>
+          </div>
         </article>
+
         <article class="skill-card glass-card">
           <div class="skill-icon">✳</div>
           <h3>AI & Machine Learning</h3>
-          <div class="tags"><span>Machine Learning</span><span>NLP</span><span>Generative AI</span><span>RAG</span></div>
+          <div class="tags">
+            <span>Machine Learning</span>
+            <span>NLP</span>
+            <span>Generative AI</span>
+            <span>RAG</span>
+          </div>
         </article>
+
         <article class="skill-card glass-card">
           <div class="skill-icon">◈</div>
           <h3>Backend & Data</h3>
-          <div class="tags"><span>FastAPI</span><span>Flask</span><span>SQLite</span><span>MySQL</span><span>REST APIs</span></div>
+          <div class="tags">
+            <span>FastAPI</span>
+            <span>Flask</span>
+            <span>SQLite</span>
+            <span>MySQL</span>
+            <span>REST APIs</span>
+          </div>
         </article>
+
         <article class="skill-card glass-card">
           <div class="skill-icon">☁</div>
           <h3>Cloud & Tools</h3>
-          <div class="tags"><span>Google Cloud</span><span>Terraform</span><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+          <div class="tags">
+            <span>Google Cloud</span>
+            <span>Terraform</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
         </article>
+
       </div>
-      <p class="skill-note">Skill levels are intentionally not rated; this portfolio focuses on the technologies I've explored and used.</p>
+
+      <p class="skill-note">
+        Skill levels are intentionally not rated; this portfolio focuses
+        on the technologies I've explored and used.
+      </p>
+
     </section>
 
+    <!-- PROJECTS -->
     <section class="section container" id="projects">
+
       <div class="section-heading">
         <p class="eyebrow">03 / SELECTED WORK</p>
         <h2>Projects I've <span class="gradient-text">built.</span></h2>
-        <p class="section-intro">A few hands-on projects that show what I've been learning and building.</p>
+        <p class="section-intro">
+          A few hands-on projects that show what I've been learning and building.
+        </p>
       </div>
+
       <div class="projects-grid">
+
         <article class="project-card glass-card">
-          <div class="project-top"><span class="project-number">01</span><span class="project-type">AI · RECRUITMENT</span></div>
-          <div class="project-art art-hire"><span>H</span><i>✳</i><b>HireSense AI</b></div>
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <span class="project-type">AI · RECRUITMENT</span>
+          </div>
+
+          <div class="project-art art-hire">
+            <span>H</span><i>✳</i><b>HireSense AI</b>
+          </div>
+
           <h3>HireSense AI</h3>
-          <p>A recruitment platform prototype that parses resumes, stores candidate and job information, and matches candidates against job requirements.</p>
-          <div class="tags"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>SQLite</span><span>PDF Parsing</span></div>
-          <a class="project-link" href="https://github.com/Manasvini1239/HireSense-AI" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
+
+          <p>
+            A recruitment platform prototype that parses resumes,
+            stores candidate and job information, and matches
+            candidates against job requirements.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>SQLAlchemy</span>
+            <span>SQLite</span>
+            <span>PDF Parsing</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/Manasvini1239/HireSense-AI"
+             target="_blank" rel="noopener noreferrer">
+            View on GitHub <span>↗</span>
+          </a>
         </article>
 
         <article class="project-card glass-card">
-          <div class="project-top"><span class="project-number">02</span><span class="project-type">AI · SAFETY</span></div>
-          <div class="project-art art-scam"><span>盾</span><i>✦</i><b>ScamSaarthi</b></div>
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <span class="project-type">AI · SAFETY</span>
+          </div>
+
+          <div class="project-art art-scam">
+            <span>盾</span><i>✦</i><b>ScamSaarthi</b>
+          </div>
+
           <h3>ScamSaarthi AI</h3>
-          <p>A hybrid scam-analysis application combining AI-assisted analysis and rule-based fallback checks, with voice analysis and scan history.</p>
-          <div class="tags"><span>Python</span><span>Streamlit</span><span>AI APIs</span><span>SQLite</span><span>Speech-to-Text</span></div>
-          <a class="project-link" href="https://github.com/Manasvini1239/scamsaarthi-ai" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
+
+          <p>
+            A hybrid scam-analysis application combining AI-assisted
+            analysis and rule-based fallback checks, with voice analysis
+            and scan history.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>AI APIs</span>
+            <span>SQLite</span>
+            <span>Speech-to-Text</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/Manasvini1239/scamsaarthi-ai"
+             target="_blank" rel="noopener noreferrer">
+            View on GitHub <span>↗</span>
+          </a>
         </article>
 
         <article class="project-card glass-card">
-          <div class="project-top"><span class="project-number">03</span><span class="project-type">NLP · CHATBOT</span></div>
-          <div class="project-art art-mimi"><span>m</span><i>✧</i><b>Mimi</b></div>
+          <div class="project-top">
+            <span class="project-number">03</span>
+            <span class="project-type">NLP · CHATBOT</span>
+          </div>
+
+          <div class="project-art art-mimi">
+            <span>m</span><i>✧</i><b>Mimi</b>
+          </div>
+
           <h3>Mimi — College Information Assistant</h3>
-          <p>A conversational web application designed to answer college-related questions using a knowledge base and language-model integration.</p>
-          <div class="tags"><span>Python</span><span>Flask</span><span>Gemini API</span><span>SQLite</span><span>NLP</span></div>
-          <a class="project-link" href="https://github.com/Manasvini1239/college_chatbot_faq" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
+
+          <p>
+            A conversational web application designed to answer
+            college-related questions using a knowledge base
+            and language-model integration.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>Gemini API</span>
+            <span>SQLite</span>
+            <span>NLP</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/Manasvini1239/college_chatbot_faq"
+             target="_blank" rel="noopener noreferrer">
+            View on GitHub <span>↗</span>
+          </a>
         </article>
+
       </div>
-      <p class="project-disclaimer">Project descriptions reflect current prototypes and implementations. Features may evolve as development continues.</p>
+
+      <p class="project-disclaimer">
+        Project descriptions reflect current prototypes and implementations.
+        Features may evolve as development continues.
+      </p>
+
     </section>
 
+    <!-- CERTIFICATIONS -->
     <section class="section container" id="certifications">
+
       <div class="section-heading">
         <p class="eyebrow">04 / LEARNING</p>
         <h2>Certifications & <span class="gradient-text">learning.</span></h2>
+        <p class="section-intro">
+          Professional certifications and technical learning achievements.
+        </p>
       </div>
 
       <div class="cert-list">
 
-        <div class="cert-row glass-card">
+        <!-- SNOWFLAKE -->
+        <a class="cert-row glass-card cert-link"
+           href="https://achieve.snowflake.com/06c74471-f914-4bee-aa04-421189009191#acc.5WvgJkCr"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">☁</div>
-          <div>
+
+          <div class="cert-info">
             <h3>SnowPro Associate</h3>
             <p class="muted">Snowflake · 2026</p>
           </div>
-          <a class="cert-arrow" href="https://achieve.snowflake.com/06c74471-f914-4bee-aa04-421189009191#acc.5WvgJkCr" target="_blank" rel="noreferrer" aria-label="View SnowPro certificate">↗</a>
-        </div>
 
-        <div class="cert-row glass-card">
+          <span class="cert-arrow">View Certificate ↗</span>
+        </a>
+
+        <!-- GOOGLE CLOUD TERRAFORM -->
+        <a class="cert-row glass-card cert-link"
+           href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23914066"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">G</div>
-          <div>
-            <h3>Google Cloud — Build Infrastructure with Terraform</h3>
+
+          <div class="cert-info">
+            <h3>Build Infrastructure with Terraform on Google Cloud</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-          <a class="cert-arrow" href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23914066" target="_blank" rel="noreferrer" aria-label="View Terraform certificate">↗</a>
-        </div>
 
-        <div class="cert-row glass-card">
+          <span class="cert-arrow">View Certificate ↗</span>
+        </a>
+
+        <!-- ELASTIC GOOGLE CLOUD -->
+        <a class="cert-row glass-card cert-link"
+           href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23913777"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">G</div>
-          <div>
+
+          <div class="cert-info">
             <h3>Elastic Google Cloud Infrastructure: Scaling and Automation</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-          <a class="cert-arrow" href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23913777" target="_blank" rel="noreferrer" aria-label="View Elastic Infrastructure certificate">↗</a>
-        </div>
 
-        <div class="cert-row glass-card">
+          <span class="cert-arrow">View Certificate ↗</span>
+        </a>
+
+        <!-- GOOGLE CLOUD FUNDAMENTALS -->
+        <a class="cert-row glass-card cert-link"
+           href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23807959"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">G</div>
-          <div>
+
+          <div class="cert-info">
             <h3>Google Cloud Fundamentals: Core Infrastructure</h3>
             <p class="muted">Google Cloud Skills Boost</p>
           </div>
-          <a class="cert-arrow" href="https://www.skills.google/public_profiles/aba463a3-dd7b-4400-9927-674b69891b50/badges/23807959" target="_blank" rel="noreferrer" aria-label="View Google Cloud Fundamentals certificate">↗</a>
-        </div>
 
-        <div class="cert-row glass-card">
+          <span class="cert-arrow">View Certificate ↗</span>
+        </a>
+
+        <!-- PYTHON FUNDAMENTALS -->
+        <div class="cert-row glass-card cert-pending">
+
           <div class="cert-mark">I</div>
-          <div>
+
+          <div class="cert-info">
             <h3>Python Fundamentals</h3>
             <p class="muted">Infosys Springboard</p>
           </div>
-          <span class="cert-arrow" aria-label="Verification link not added">↗</span>
+
+          <span class="muted">Verification link pending</span>
         </div>
 
-        <div class="cert-row glass-card">
+        <!-- GIT CERTIFICATE -->
+        <a class="cert-row glass-card cert-link"
+           href="./1-0a0f1dc9-af4a-44b0-a167-2c5e59b27df5.pdf"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">G</div>
-          <div>
+
+          <div class="cert-info">
             <h3>Hands-on Version Control with Git</h3>
             <p class="muted">Certification</p>
           </div>
-          <a class="cert-arrow" href="./1-0a0f1dc9-af4a-44b0-a167-2c5e59b27df5.pdf" target="_blank" rel="noreferrer" aria-label="View Git certificate">↗</a>
-        </div>
 
-        <div class="cert-row glass-card">
+          <span class="cert-arrow">View Certificate ↗</span>
+        </a>
+
+        <!-- ORACLE -->
+        <a class="cert-row glass-card cert-link"
+           href="https://mylearn.oracle.com/ou/learning-path/ai-for-you-training-and-assessment/152600"
+           target="_blank" rel="noopener noreferrer">
+
           <div class="cert-mark">O</div>
-          <div>
+
+          <div class="cert-info">
             <h3>Oracle AI for You</h3>
             <p class="muted">Oracle</p>
           </div>
-          <a class="cert-arrow" href="https://mylearn.oracle.com/ou/learning-path/ai-for-you-training-and-assessment/152600" target="_blank" rel="noreferrer" aria-label="View Oracle AI for You learning path">↗</a>
-        </div>
+
+          <span class="cert-arrow">View Learning Path ↗</span>
+        </a>
 
       </div>
 
-      <p class="skill-note">Explore my certifications and learning achievements.</p>
+      <p class="skill-note">
+        Explore my certifications and learning achievements.
+      </p>
+
     </section>
 
+    <!-- CONTACT -->
     <section class="contact-section" id="contact">
+
       <div class="container contact-inner">
+
         <p class="eyebrow">05 / CONTACT</p>
-        <h2>Let's build something<br><span class="gradient-text">meaningful.</span></h2>
-        <p>I'm open to AI/ML internship opportunities, collaborative projects and conversations about technology.</p>
-        <a class="button button-primary" href="mailto:manasvini.udupa@gmail.com">Say hello <span>↗</span></a>
+
+        <h2>
+          Let's build something<br>
+          <span class="gradient-text">meaningful.</span>
+        </h2>
+
+        <p>
+          I'm open to AI/ML internship opportunities, collaborative
+          projects and conversations about technology.
+        </p>
+
+        <a class="button button-primary"
+           href="mailto:manasvini.udupa@gmail.com">
+          Say hello <span>↗</span>
+        </a>
+
         <div class="contact-socials">
-          <a href="https://www.linkedin.com/in/manasvini-udupa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="https://github.com/Manasvini1239" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/manasvini-udupa/"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+          <a href="https://github.com/Manasvini1239"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
+
       </div>
+
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer container">
+
     <a class="logo" href="#home">MU<span>.</span></a>
-    <p>Designed & built with curiosity. © <span id="year"></span> Manasvini Udupa</p>
+
+    <p>
+      Designed & built with curiosity.
+      © <span id="year"></span> Manasvini Udupa
+    </p>
+
     <a href="#home">Back to top ↑</a>
+
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
